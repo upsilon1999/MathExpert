@@ -38,7 +38,7 @@
 | **Ch 01** | [数理逻辑、证明方法与集合论语言](./chapters/ch01_logic_proofs_sets.md) | 命题与量词（$\forall, \exists, \exists!$）、充分/必要条件与逆否命题、直接证明/反证法/数学归纳法（弱与强）、集合运算与 De Morgan 律、笛卡尔积、指示函数 $\mathbf{1}_A$、二元关系、等价关系与偏序 | 真值表与集合运算符号验证、量词顺序几何对比、无穷指标族交集与指示函数/划分/Hasse 图 | ✅ |
 | **Ch 02** | [映射、函数、实数完备性与上下确界](./chapters/ch02_maps_reals_sup_inf.md) | 映射与定义域/陪域/值域、单射/满射/双射、像与原像 $f^{-1}(B)$、函数复合与逆映射、实数完备性公理、上下界、**$\sup$（上确界）与 $\inf$（下确界）**、$\limsup$ 与 $\liminf$、绝对值与三角不等式 | 映射类型与前像/原像几何对比、有理数空洞与 $\sup$ 的 $\varepsilon$-刻画、震荡数列 $\sup/\inf/\limsup/\liminf$ 包络演化 | ✅ |
 | **Ch 03** | [求和、连乘、渐近分析与组合计数](./chapters/ch03_sums_asymptotics_combinatorics.md) | $\sum$ 与 $\prod$ 运算法则、双重求和换序与 Abel 分部求和、渐近记号（$O, \Omega, \Theta, o, \omega, \tilde{O}, \sim$）、排列组合、二项式与多项式定理、容斥原理、鸽巢原理、Stirling 阶乘近似、线性递推与主定理 | 常见增长率函数双对数对比图与 $\Theta$ 双包络夹逼、三角双重求和换序网格、Stirling 近似相对误差曲线 | ✅ |
-| **Ch 04** | 复数代数、欧拉公式与三角/双曲函数 | 复数域 $\mathbb{C}$、复平面与模/辐角、共轭运算、**欧拉公式 $e^{i\theta}=\cos\theta+i\sin\theta$**、De Moivre 定理、$n$ 次单位根、复指数乘法即旋转缩放、双曲函数（$\sinh, \cosh, \tanh$）与反双曲函数恒等式 | 复平面旋转乘法、$n$ 次单位根正多边形、双曲与三角函数对比图 | ⬜ |
+| **Ch 04** | [复数代数、欧拉公式与三角/双曲函数](./chapters/ch04_complex_euler_hyperbolic.md) | 复数域 $\mathbb{C}$、复平面与模/辐角、共轭运算、**欧拉公式 $e^{i\theta}=\cos\theta+i\sin\theta$**、De Moivre 定理、$n$ 次单位根、复指数乘法即旋转缩放、双曲函数（$\sinh, \cosh, \tanh$）与反双曲函数恒等式 | 复平面旋转乘法、$n$ 次单位根正多边形、单位圆 vs 双曲线等面积扇形与双曲/三角函数对比图 | ✅ |
 
 ---
 
