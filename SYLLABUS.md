@@ -48,7 +48,7 @@
 | 章节 | 标题 | 核心数学知识点 | Python 可视化 / 数值实验 | 状态 |
 | :---: | :--- | :--- | :--- | :---: |
 | **Ch 05** | [数列极限、级数收敛与自然常数 $e$](./chapters/ch05_sequences_series_e.md) | $\varepsilon$-$N$ 严格定义、夹逼定理、单调有界定理、Bolzano-Weierstrass 定理、Cauchy 收敛准则、自然常数 $e=\lim(1+1/n)^n$、无穷级数敛散性判别法（比较/比值/根值/积分/交错）、绝对与条件收敛（黎曼重排）、幂级数与收敛半径 | $\varepsilon$-$N$ 双层管状带、自然常数 $e$ 双路径逼近、调和级数 vs $p$-级数分水岭与黎曼重排轨迹 | ✅ |
-| **Ch 06** | 函数极限、连续性与 Lipschitz 连续 | $\varepsilon$-$\delta$ 定义、左右极限与间断点分类、连续性运算、闭区间三大定理（介值定理 IVT、有界性、Weierstrass 最值定理 EVT）、一致连续、**Lipschitz 连续与 Hölder 连续**及其几何双锥解释 | 连续/一致连续/Lipschitz 双锥约束几何对比图 | ⬜ |
+| **Ch 06** | [函数极限、连续性与 Lipschitz 连续](./chapters/ch06_limits_continuity_lipschitz.md) | $\varepsilon$-$\delta$ 定义与去心邻域、Heine 归结定理、左右极限与间断点分类（含 Dirichlet/Thomae）、连续性运算与复合、闭区间四大定理（有界/EVT/IVT/Heine-Cantor，含一维不动点）、一致连续、**Lipschitz 连续与 $\alpha$-Hölder 连续**及其几何双锥与严格包含阶梯 | $\varepsilon$-$\delta$ 去心邻域通道、闭区间 EVT/IVT 全景、$1/x$ 非一致连续窗口与 Lipschitz 双锥 vs $\sqrt{x}$ 越界图 | ✅ |
 | **Ch 07** | 一元微分学、中值定理与泰勒展开 | 导数与微分本质（局部线性逼近）、完整求导法则与反函数/隐函数求导、Fermat/Rolle/Lagrange/Cauchy 四大中值定理、洛必达法则及失效反例、**带 Peano 与 Lagrange 余项的泰勒定理**、一元凸性与一二阶极值判别 | 不同阶数泰勒多项式逼近误差图、Lagrange 中值定理切线几何图 | ⬜ |
 | **Ch 08** | 一元积分学、反常积分与微积分基本定理 | Darboux 上下和与 Riemann 积分定义、积分中值定理、微积分基本定理（FTC I & II）、换元积分法、**分部积分法**、无穷区间与无界被积函数的反常积分敛散判别 | Riemann 分割逼近演示、反常积分 $1/x^p$ 收敛临界曲线 | ⬜ |
 | **Ch 09** | 特殊函数、含参变量积分与 Dirac $\delta$ | **Gamma 函数 $\Gamma(z)$** 与阶乘延拓、**Beta 函数 $B(\alpha,\beta)$** 与关系式、Digamma 函数 $\psi(z)$、误差函数 $\mathrm{erf}(x)$、**Leibniz 积分号下求导法则**（含变限与含参）、**Dirac $\delta(x)$ 广义函数**的筛选性质与高斯逼近序列 | $\Gamma(x)$ 延拓曲线、高斯窄峰序列逼近 Dirac $\delta$ 动画静态序列图 | ⬜ |
