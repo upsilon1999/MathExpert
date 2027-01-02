@@ -90,7 +90,7 @@
 
 | 章节 | 标题 | 核心数学知识点 | Python 可视化 / 数值实验 | 状态 |
 | :---: | :--- | :--- | :--- | :---: |
-| **Ch 24** | 常微分方程（ODE）基础与存在唯一性 | 一阶 ODE（可分离、齐次、线性与积分因子、Bernoulli）、**Lipschitz 条件与 Picard-Lindelöf 存在唯一性定理**（及非唯一性反例 $y'=y^{1/2}$）、高阶常系数线性 ODE 特征方程解法与特解 | 方向场与积分曲线族、非 Lipschitz 导致多解分叉可视化 | ⬜ |
+| **Ch 24** | [常微分方程（ODE）基础与存在唯一性](./chapters/ch24_ode_basics_picard_lindelof.md) | ODE 基础概念与方向场、四类一阶 ODE 经典解析解法（可分离含平衡解检查、齐次、**一阶线性与积分因子法**、**Bernoulli 方程与 Logistic 模型**）、**Grönwall 不等式**（微分版与积分版零跳步严证）、**Lipschitz 条件与 Picard-Lindelöf 局部/全局存在唯一性定理**（Volterra 积分方程 + Picard 迭代阶乘收敛 + Weierstrass $M$-判别法 + 初值指数稳定界完整自洽证明）、三大条件破裂反例（**非 Lipschitz Peano 扫帚多解分叉 $y'=\sqrt{y}$**、**有限时间爆破 $y'=y^2$**、不连续无解）、高阶常系数线性 ODE（**Wronskian 与 Abel 恒等式**零跳步证明及 Peano 陷阱、解空间维数 $=n$、**指数算子移位恒等式 $P(D)[e^{rt}u]=e^{rt}P(D+r)[u]$** 严证 $m$ 重根与共轭复根结构、待定系数共振修正与 **Lagrange 常数变易法**） | Logistic 方程方向场与积分曲线族 + 非 Lipschitz $y'=\sqrt{y}$ Peano 扫帚多解分叉图、例题 24.2 Picard 迭代超指数 $1/k!$ 收敛全景与有限时间爆破 $y'=y^2$ 渐近逃逸图 | ✅ |
 | **Ch 25** | 线性与非线性动力系统、稳定性与数值求解 | 一阶线性 ODE 组 $\dot{\mathbf{x}}=\mathbf{A}\mathbf{x}$ 的矩阵指数解 $e^{\mathbf{A}t}\mathbf{x}_0$、二维相平面与平衡点全分类（节点/焦点/中心/鞍点）、非线性系统线性化与 **Lyapunov 稳定性定理**、数值求解器（显式/隐式 Euler、中点法、**Runge-Kutta RK4**）的局部截断误差与刚性稳定性 | 6 种典型二维线性相图、Euler vs RK4 vs 隐式法在刚性方程上的对比图 | ⬜ |
 | **Ch 26** | 偏微分方程（PDE）导论——输运与扩散 | 偏微分方程基本概念与二阶线性 PDE 分类（椭圆/抛物/双曲）、一阶传输方程与特征线法、**连续性方程 $\partial_t \rho + \nabla\cdot(\rho\mathbf{v})=0$** 的质量守恒推导、**热传导/扩散方程 $\partial_t u = D\Delta u$** 与高斯热核基本解、分离变量法 | 一维对流输运与热传导扩散随时间演化的时空热图与剖面曲线 | ⬜ |
 
